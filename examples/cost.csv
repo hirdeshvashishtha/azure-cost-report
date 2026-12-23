@@ -1,0 +1,4 @@
+ServiceName,CostInBillingCurrency,BillingCurrency
+Compute,12.50,USD
+Storage,3.25,USD
+Compute,2.50,USD
